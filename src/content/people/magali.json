@@ -1,0 +1,89 @@
+{
+  "name": "Magali",
+  "specialty": "Conseillère en image spécialisée en colorimétrie",
+  "spaces": [
+    "la-bulle",
+    "atelier"
+  ],
+  "summary": "Magali vous accompagne dans la découverte des couleurs qui vous mettent naturellement en valeur. À travers la colorimétrie et le conseil en image, elle vous aide à affirmer votre personnalité, à renforcer votre confiance en vous et à vous sentir bien dans votre image.",
+  "approachTitle": "La couleur pour révéler",
+  "approachAccent": "votre singularité.",
+  "approachSections": [
+    {
+      "heading": "Qui suis-je ?",
+      "headingStyle": "small",
+      "paragraphs": [
+        "Je suis Magali Clairgeau, conseillère en image spécialisée en colorimétrie et fondatrice de Rév’elle Nuance.\n\nPassionnée par les couleurs depuis toujours, j’ai ressenti, après 25 années d’expérience dans l’accompagnement de projets au sein d’une grande entreprise, le besoin de donner un nouveau sens à ma vie professionnelle.\n\nCe qui m’a toujours animée, ce sont les personnes. J’aime écouter, créer du lien, accompagner et apporter du positif au quotidien.\n\nC’est presque naturellement que j’ai décidé de me former à la colorimétrie auprès de l’ESR – École Supérieure de Relooking de Paris, pour transformer cette passion en un véritable savoir-faire.\n\nAujourd’hui, avec Rév’elle Nuance, j’utilise la couleur comme un outil de reconnexion à soi et de valorisation de son image personnelle."
+      ]
+    },
+    {
+      "heading": "Mon approche : révéler plutôt que transformer",
+      "headingStyle": "small",
+      "paragraphs": [
+        "Je crois que les couleurs ne servent pas seulement à embellir une silhouette ou à composer une tenue. Elles peuvent aussi révéler une personnalité, transmettre une émotion et nous aider à porter un regard différent sur nous-mêmes.\n\nMon approche repose sur l’écoute, la bienveillance et la personnalisation. Il ne s’agit pas de vous transformer ni de vous imposer des règles, mais de vous aider à découvrir les couleurs qui vous ressemblent.\n\nMon souhait : vous permettre de vous sentir bien dans votre image et de révéler ce qui vous rend unique."
+      ]
+    },
+    {
+      "heading": "Pourquoi faire une séance de colorimétrie ?",
+      "headingStyle": "small",
+      "paragraphs": [
+        "Pourquoi certaines couleurs illuminent-elles votre visage tandis que d’autres accentuent vos traits de fatigue ? La colorimétrie permet de comprendre quelles nuances s’harmonisent naturellement avec votre teint, vos yeux et vos cheveux.\n\nUne séance de colorimétrie vous permet de :\n\n• Révéler votre beauté naturelle.\n• Renforcer votre confiance et votre estime de vous.\n• Identifier les couleurs qui mettent votre visage en valeur.\n• Faire des choix vestimentaires plus éclairés.\n• Acheter moins, mais mieux.\n• Gagner du temps au quotidien.\n• Affirmer une image qui vous ressemble.\n\nAu-delà de l’apparence, c’est avant tout un moment pour prendre soin de vous."
+      ]
+    },
+    {
+      "heading": "Mes prestations",
+      "headingStyle": "small",
+      "paragraphs": [
+        "COLORIMÉTRIE\nDécouvrez les couleurs, les nuances et les harmonies qui mettent naturellement votre visage en valeur.\n\nCONSEIL EN IMAGE\nApprenez à valoriser votre image et à faire des choix vestimentaires qui correspondent à votre personnalité.\n\nACCOMPAGNEMENTS PERSONNALISÉS\nPrenez le temps d’explorer vos envies, votre personnalité et votre rapport à votre image, dans un cadre bienveillant et sans jugement."
+      ]
+    },
+    {
+      "heading": "Votre diagnostic colorimétrique au KerFlow",
+      "headingStyle": "small",
+      "paragraphs": [
+        "Je vous accueille dans La Bulle, l’espace de consultation du KerFlow, à Clamart, pour une séance individuelle de colorimétrie.\n\nL’offre Diagnostic Nuance\nDurée : 1h30\nTarif : 85 €\n\nAu programme :\n• Questionnaire sur votre rapport aux couleurs et vos attentes.\n• Analyse chromatique à l’aide de tissus colorés.\n• Détermination de votre saison colorimétrique et de votre palette idéale.\n• Conseils sur les harmonies de couleurs et les accessoires.\n• Book récapitulatif de la séance.\n• Nuancier numérique et palette imprimée.\n\nPour prendre rendez-vous, contactez-moi directement :\nTéléphone : 06 72 80 61 78\nE-mail : magali@revellenuance.com\nSite internet : revellenuance.fr\nInstagram : @revellenuance\n\nLa couleur vous va si bien. Osez la révéler."
+      ]
+    }
+  ],
+  "visualMode": "color",
+  "photo": {
+    "image": "/uploads/people/magali/photo/image.png",
+    "crops": {
+      "profile": {
+        "x": 26.568108822973745,
+        "y": 100,
+        "zoom": 1.2
+      },
+      "horizontalCard": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1.08
+      },
+      "portraitCard": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "careCard": {
+        "x": 100,
+        "y": 50,
+        "zoom": 1.12
+      },
+      "preventionCard": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1.09
+      }
+    }
+  },
+  "imageClass": "foam",
+  "imageLabel": "Magali et vetement colorés",
+  "links": {
+    "primaryLinkLabel": "Site web",
+    "primaryLinkUrl": "revellenuance.fr",
+    "secondaryLinkLabel": "Instagram",
+    "secondaryLinkUrl": "https://www.instagram.com/revellenuance/?hl=fr"
+  },
+  "visible": true,
+  "order": 2
+}
