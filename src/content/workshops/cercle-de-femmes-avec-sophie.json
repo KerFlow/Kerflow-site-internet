@@ -1,0 +1,52 @@
+{
+  "title": "Cercle de femmes avec Sophie ",
+  "visible": true,
+  "archived": false,
+  "date": "19 janvier 2027",
+  "time": "21h",
+  "duration": "1h30",
+  "price": "30€",
+  "bookingRequired": true,
+  "ctaLabel": "Réserver",
+  "ctaUrl": "https://tidycal.com/lesvoixdesophie/cercle-de-femme-au-kerflow",
+  "summary": "Un espace de partage et d’écoute pour déposer ses émotions, ses expériences et son vécu, sans attente ni jugement. Guidée par Sophie, facilitatrice, cette rencontre entre femmes invite à se reconnecter à soi et aux autres, dans un cadre sécurisant et bienveillant. Un moment pour soi, pour se sentir écoutée, accueillie et moins seule.",
+  "sections": [
+    {
+      "heading": "Une parenthèse sorore pour prendre soin de soi ",
+      "paragraphs": [
+        "As-tu déjà ressenti le besoin de parler sans être interrompue, sans recevoir des conseils non-sollicitée, sans être jugée ? As-tu envie d'être écoutée et accueillie comme tu es, sans attente ni jugement ? C'est ce que tu vas pouvoir vivre dans un Cercle de femmes. Le principe ? Des femmes qui se réunissent pour déposer leur parole, leur vécu, leurs expériences ou leurs émotions en toute sécurité dans un cadre bienveillant tenu par Sophie, facilitatrice. Ce cercle est une expérience, pas un exercice. Tu n'as rien à prévoir sauf une tenue dans laquelle tu te sens bien. Je t'accueillerai et te guiderai tout au long de la séance, et tu en ressortiras plus légère, et surtout moins seule. \n\n"
+      ]
+    },
+    {
+      "heading": "Qui est Sophie ? ",
+      "paragraphs": [
+        "Chercheure en sciences du langage reconvertie dans l'accompagnement des victimes de Violences Sexuelles, Sophie facilite trois cercles de parole par mois depuis trois ans. Sa spécialité : les personnes ayant subi des traumatismes, et celles qui les accompagnent. Pour elle, cette pratique va bien au-delà des cercles de parole : c'est une nouvelle façon de communiquer entre êtres humains."
+      ]
+    },
+    {
+      "heading": "Comment réserver ?",
+      "paragraphs": [
+        "Via le lien de réservation suivant : https://tidycal.com/lesvoixdesophie/cercle-de-femme-au-kerflow ou en contactant directement Sophie par mail au rose.sophiem@gmail.com ou téléphone au 06 82 56 27 16"
+      ]
+    }
+  ],
+  "photo": {
+    "image": "/uploads/workshops/cercle-de-femmes-avec-sophie/photo/image.png",
+    "crops": {
+      "card": {
+        "x": 50,
+        "y": 54.97721354166665,
+        "zoom": 1
+      },
+      "detail": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      }
+    }
+  },
+  "imageClass": "photo-clay",
+  "imageLabel": "affiche du cercle ",
+  "featured": false,
+  "order": 2
+}
