@@ -1,0 +1,55 @@
+{
+  "name": "Sophie",
+  "specialty": "Cercle de Femmes",
+  "spaces": [
+    "atelier"
+  ],
+  "summary": "Ancienne chercheuse en sciences du langage, Sophie est spécialisée dans l’accompagnement des personnes ayant vécu des traumatismes. Elle anime au KerFlow des cercles de femmes, favorisant l’écoute, le partage et la création de liens.",
+  "approachTitle": "Prendre le temps",
+  "approachAccent": "de se parler",
+  "approachSections": [
+    {
+      "heading": "Sophie anime les Cercles de Femmes du mardi soir",
+      "headingStyle": "small",
+      "paragraphs": [
+        "Chercheure en sciences du langage reconvertie dans l'accompagnement des victimes de Violences Sexuelles, Sophie facilite trois cercles de parole par mois depuis trois ans. Sa spécialité : les personnes ayant subi des traumatismes, et celles qui les accompagnent. Pour elle, cette pratique va bien au-delà des cercles de parole : c'est une nouvelle façon de communiquer entre êtres humains.\n"
+      ]
+    }
+  ],
+  "visualMode": "image",
+  "photo": {
+    "image": "/uploads/people/sophie/photo/image.jpeg",
+    "crops": {
+      "profile": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "horizontalCard": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "portraitCard": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "careCard": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "preventionCard": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      }
+    }
+  },
+  "imageClass": "foam",
+  "imageLabel": "portrait",
+  "links": {},
+  "visible": true,
+  "order": 3
+}
