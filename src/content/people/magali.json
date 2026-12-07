@@ -45,7 +45,7 @@
       ]
     }
   ],
-  "visualMode": "color",
+  "visualMode": "image",
   "photo": {
     "image": "/uploads/people/magali/photo/image.png",
     "crops": {
