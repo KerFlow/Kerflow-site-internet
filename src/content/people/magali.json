@@ -50,14 +50,14 @@
     "image": "/uploads/people/magali/photo/image.png",
     "crops": {
       "profile": {
-        "x": 26.568108822973745,
-        "y": 100,
-        "zoom": 1.2
+        "x": 50,
+        "y": 50,
+        "zoom": 1
       },
       "horizontalCard": {
         "x": 50,
         "y": 50,
-        "zoom": 1.08
+        "zoom": 1
       },
       "portraitCard": {
         "x": 50,
@@ -65,14 +65,14 @@
         "zoom": 1
       },
       "careCard": {
-        "x": 100,
+        "x": 50,
         "y": 50,
-        "zoom": 1.12
+        "zoom": 1
       },
       "preventionCard": {
         "x": 50,
         "y": 50,
-        "zoom": 1.09
+        "zoom": 1
       }
     }
   },
