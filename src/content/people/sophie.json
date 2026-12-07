@@ -56,7 +56,12 @@
   },
   "imageClass": "foam",
   "imageLabel": "portrait",
-  "links": {},
+  "links": {
+    "primaryLinkLabel": "Site internet",
+    "primaryLinkUrl": "https://lesvoixdesophie.com/",
+    "secondaryLinkLabel": "Instagram",
+    "secondaryLinkUrl": "https://www.instagram.com/lesvoixdesophie"
+  },
   "visible": true,
   "order": 3
 }
