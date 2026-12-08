@@ -1,26 +1,14 @@
 {
   "name": "Manon",
-  "order": 1,
-  "visible": true,
+  "specialty": "Coach Mamdanse*",
   "spaces": [
     "atelier"
   ],
-  "specialty": "Coach Mamdanse*",
-  "visualMode": "image",
-  "imageClass": "foam",
-  "imageLabel": "Manon",
-  "links": {
-    "primaryLinkLabel": "Prendre rendez-vous",
-    "primaryLinkUrl": "/contact/",
-    "secondaryLinkLabel": "Instagram",
-    "secondaryLinkUrl": "https://www.instagram.com/man.danse92/?hl=fr"
-  },
   "summary": "MamDanse invite parents et bébés à bouger ensemble à travers la danse, les bercements et le portage, sans prérequis.",
   "approachTitle": "Prendre le temps",
   "approachAccent": "de sentir.",
   "approachSections": [
     {
-      "heading": "",
       "headingStyle": "small",
       "paragraphs": [
         "crée par Sonia duchesne.",
@@ -31,12 +19,13 @@
       ]
     }
   ],
+  "visualMode": "image",
   "photo": {
-    "image": "/uploads/people/manon-1/image.jpeg",
+    "image": "/uploads/people/manon-1/photo/image.jpeg",
     "crops": {
       "profile": {
         "x": 50,
-        "y": 50,
+        "y": 19.17463281700808,
         "zoom": 1
       },
       "horizontalCard": {
@@ -60,5 +49,15 @@
         "zoom": 1
       }
     }
-  }
+  },
+  "imageClass": "foam",
+  "imageLabel": "Manon",
+  "links": {
+    "primaryLinkLabel": "Prendre rendez-vous",
+    "primaryLinkUrl": "/contact/",
+    "secondaryLinkLabel": "Instagram",
+    "secondaryLinkUrl": "https://www.instagram.com/man.danse92/?hl=fr"
+  },
+  "visible": true,
+  "order": 1
 }
