@@ -1,14 +1,15 @@
 {
   "name": "Manon",
-  "specialty": "Praticienne en réflexologie émotionnelle bébé/enfants ",
+  "specialty": "Réflexologie émotionnelle bébé & enfant – Accompagnement émotionnel de la femme",
   "spaces": [
     "la-bulle"
   ],
-  "summary": "La réflexologie bébé émotionnelle accompagne les tout-petits par un toucher doux, pour apaiser les petits maux et partager un moment de connexion.",
+  "summary": "Manon accompagne les bébés, les enfants et les femmes dans leur mieux-être émotionnel. À travers une approche douce, personnalisée et bienveillante, elle invite chacun à accueillir ses émotions et à cultiver son équilibre intérieur.",
   "approachTitle": "Prendre le temps",
-  "approachAccent": "de sentir.",
+  "approachAccent": "d'accueillir ses émotions.",
   "approachSections": [
     {
+      "heading": "La réflexologie Bébé Emotionnelle ",
       "headingStyle": "small",
       "paragraphs": [
         "La Réflexologie Bébé Émotionnelle®️, créée par Caroline Hamon, est une approche douce qui accompagne les bébés dès la naissance et les jeunes enfants (0-13ans) à travers le toucher et la stimulation de zones réflexes des pieds.",
@@ -17,6 +18,13 @@
         "À travers des gestes doux et adaptés, je vous accompagne pour créer un moment de détente, de connexion et de douceur avec votre enfant.",
         "Durant la séance, certains gestes peuvent vous être transmis afin de pouvoir continuer ces moments de bien-être à la maison.",
         "Au KerFlow dès janvier 2027 tous les lundis matin, sur rendez-vous uniquement"
+      ]
+    },
+    {
+      "heading": "Le rééquilibrage émotionnel - femme",
+      "headingStyle": "small",
+      "paragraphs": [
+        "Un temps pour soi, pour se reconnecter à ses émotions et retrouver un équilibre intérieur. Un accompagnement personnalisé, dans une approche douce et bienveillante.\n"
       ]
     }
   ],
