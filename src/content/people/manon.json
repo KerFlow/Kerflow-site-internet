@@ -1,26 +1,14 @@
 {
   "name": "Manon",
-  "order": 2,
-  "visible": true,
+  "specialty": "Praticienne en réflexologie émotionnelle bébé/enfants ",
   "spaces": [
     "la-bulle"
   ],
-  "specialty": "Praticienne en réflexologie émotionnelle bébé/enfants ",
-  "visualMode": "image",
-  "imageClass": "foam",
-  "imageLabel": "Photo de Manon",
-  "links": {
-    "primaryLinkLabel": "Prendre rendez-vous",
-    "primaryLinkUrl": "/contact/",
-    "secondaryLinkLabel": "Instagram",
-    "secondaryLinkUrl": "https://www.instagram.com/man.danse92/?hl=fr"
-  },
   "summary": "La réflexologie bébé émotionnelle accompagne les tout-petits par un toucher doux, pour apaiser les petits maux et partager un moment de connexion.",
   "approachTitle": "Prendre le temps",
   "approachAccent": "de sentir.",
   "approachSections": [
     {
-      "heading": "",
       "headingStyle": "small",
       "paragraphs": [
         "La Réflexologie Bébé Émotionnelle®️, créée par Caroline Hamon, est une approche douce qui accompagne les bébés dès la naissance et les jeunes enfants (0-13ans) à travers le toucher et la stimulation de zones réflexes des pieds.",
@@ -32,8 +20,9 @@
       ]
     }
   ],
+  "visualMode": "image",
   "photo": {
-    "image": "/uploads/people/manon/image.jpeg",
+    "image": "/uploads/people/manon/photo/image.jpeg",
     "crops": {
       "profile": {
         "x": 50,
@@ -61,5 +50,15 @@
         "zoom": 1
       }
     }
-  }
+  },
+  "imageClass": "foam",
+  "imageLabel": "Photo de Manon",
+  "links": {
+    "primaryLinkLabel": "Prendre rendez-vous",
+    "primaryLinkUrl": "https://lunayalespacedesemotions.simplybook.it/v2/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAb21jcAWLZu1leHRuA2FlbQIxMQBwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwABp5MVsdCVvUzFq3wC0a-P3YcwTRc7ar6o31OtIFnP6-RTJur1OSQ0RfaBxQde_aem_5Cf2FAJ7EDEUwumbeA1bGg",
+    "secondaryLinkLabel": "Instagram",
+    "secondaryLinkUrl": "https://www.instagram.com/lunaya_lespace_des_emotions?gwpx=cXQ5MGFzOGdvZGQ1"
+  },
+  "visible": true,
+  "order": 2
 }
