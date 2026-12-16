@@ -1,0 +1,69 @@
+{
+  "name": "Miki",
+  "specialty": "Massage Kobido – Rituel japonais",
+  "spaces": [
+    "le-cocon"
+  ],
+  "summary": "Certifiée en massage Kobido, Miki propose un rituel visage inspiré de l’art traditionnel japonais, mêlant douceur, précision et harmonie des gestes.",
+  "approachTitle": "Prendre le temps",
+  "approachAccent": "de ralentir",
+  "approachSections": [
+    {
+      "heading": "Rituel Japonais",
+      "headingStyle": "small",
+      "paragraphs": [
+        "Inspirée par l’art traditionnel japonais du Kobido, Miki vous invite à découvrir un massage bien-être du visage alliant douceur, précision et harmonie des gestes.\n\nCertifiée en massage Kobido, elle met toute son attention au service de votre bien-être et propose chaque séance comme une véritable parenthèse de calme."
+      ]
+    },
+    {
+      "heading": "Un moment pour soi",
+      "headingStyle": "small",
+      "paragraphs": [
+        "À travers des gestes délicats, rythmés et enveloppants, le massage aide à relâcher les tensions du visage et à s’accorder un vrai moment de lâcher-prise.\n\nChaque séance est pensée dans une atmosphère apaisante et raffinée, où l’on prend simplement le temps de ralentir."
+      ]
+    },
+    {
+      "heading": "Le rituel",
+      "headingStyle": "small",
+      "paragraphs": [
+        "Massage bien-être du visage — 1h\n\nTarif habituel : 80 €\n\nOffre de lancement : 60 € au lieu de 80 €\n\nOffre valable pendant les deux premiers mois de lancement (janvier et février 2027)\n\nPrestation de bien-être à but non thérapeutique."
+      ]
+    }
+  ],
+  "visualMode": "image",
+  "photo": {
+    "image": "/uploads/people/miki/photo/image.jpg",
+    "crops": {
+      "profile": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "horizontalCard": {
+        "x": 50,
+        "y": 44.469062662062946,
+        "zoom": 1
+      },
+      "portraitCard": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "careCard": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "preventionCard": {
+        "x": 50,
+        "y": 41.805787275299224,
+        "zoom": 1
+      }
+    }
+  },
+  "imageClass": "foam",
+  "imageLabel": "Miki",
+  "links": {},
+  "visible": true,
+  "order": 4
+}
