@@ -1,0 +1,74 @@
+{
+  "name": "Angelle Capillon",
+  "specialty": "Massages bien-être & hypnose",
+  "spaces": [
+    "le-cocon",
+    "la-bulle"
+  ],
+  "summary": "Esthéticienne diplômée depuis plus de 20 ans, Angelle propose des massages bien-être personnalisés et des séances d’hypnose, avec une approche attentive, douce et sur mesure.",
+  "approachTitle": "Prendre soin",
+  "approachAccent": "selon votre besoin.",
+  "approachSections": [
+    {
+      "heading": "Une approche sur mesure",
+      "headingStyle": "small",
+      "paragraphs": [
+        "Esthéticienne diplômée depuis plus de vingt ans, Angelle accompagne chaque personne avec une attention particulière portée à l’écoute, au confort et à la précision du geste.\n\nAvant chaque massage, elle prend le temps d’échanger avec vous afin d’adapter la séance à vos envies du moment : besoin de relâcher les tensions, de se détendre profondément ou de cibler une zone particulière du corps."
+      ]
+    },
+    {
+      "heading": "Les massages proposés",
+      "headingStyle": "small",
+      "paragraphs": [
+        "Les Rituels — 40 min • 60 €\nUn soin ciblé entièrement consacré à la zone qui en a le plus besoin : dos, ventre, crâne & visage ou jambes.\n\nL’Essentielle — 1h • 90 €\nUn massage personnalisé selon vos envies et les zones à privilégier.\n\nL’Angélique — 1h30 • 120 €\nUn rituel associant relaxation guidée, massage sur mesure et retour en douceur.\n\nLe Soin Silhouette — 1h • 90 €\nUn modelage drainant inspiré de la méthode brésilienne, aux gestes toniques, pour une sensation de légèreté."
+      ]
+    },
+    {
+      "heading": "Et aussi : l’hypnose",
+      "headingStyle": "small",
+      "paragraphs": [
+        "Formée à l’hypnose ericksonienne, Angelle propose également des séances personnalisées, au KerFlow ou en visio selon les besoins.\n\nPour découvrir l’ensemble de son parcours, de ses prestations et réserver directement, vous pouvez également consulter son site internet."
+      ]
+    }
+  ],
+  "visualMode": "color",
+  "photo": {
+    "crops": {
+      "profile": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "horizontalCard": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "portraitCard": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "careCard": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "preventionCard": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      }
+    }
+  },
+  "imageClass": "foam",
+  "imageLabel": "Ange",
+  "links": {
+    "primaryLinkLabel": "Site web",
+    "primaryLinkUrl": "https://www.angelle-bienetreformation.com/",
+    "secondaryLinkLabel": "Instagram",
+    "secondaryLinkUrl": "https://www.instagram.com/angele_bienetre_/"
+  },
+  "visible": true,
+  "order": 2
+}
