@@ -1,0 +1,16 @@
+{
+  "name": "Formules annuelles",
+  "order": 1,
+  "visible": true,
+  "featured": false,
+  "intro": "Vous souhaitez vous engager dans une pratique régulière ? KerFlow vous propose des formules annuelles personnalisées, adaptées à votre rythme et à vos envies, jusqu'à la mi-juillet.",
+  "features": [
+    "Une formule personnalisée selon vos besoins",
+    "Une pratique régulière pour progresser durablement",
+    " Une inscription possible en cours d'année",
+    "Un tarif adapté à la durée restante de la saison",
+    "Une facture pour une éventuelle prise en charge par votre CSE"
+  ],
+  "ctaLabel": "Demander un devis personnalisé",
+  "ctaUrl": "/contact/"
+}
