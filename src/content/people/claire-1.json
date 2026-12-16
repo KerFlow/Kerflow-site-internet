@@ -1,0 +1,68 @@
+{
+  "name": "Claire",
+  "specialty": "Massages bien-être",
+  "spaces": [
+    "le-cocon"
+  ],
+  "summary": "Claire propose des massages bien-être personnalisés, pensés pour favoriser la détente, relâcher les tensions et s’adapter aux besoins de chacun. Elle propose notamment des massages californiens, des massages ciblés dos, nuque et visage, ainsi que des massages pour femmes enceintes.",
+  "approachTitle": "Prendre le temps",
+  "approachAccent": "de relâcher les tensions.",
+  "approachSections": [
+    {
+      "headingStyle": "small",
+      "paragraphs": [
+        "Claire propose au KerFlow des massages bien-être pensés comme une véritable parenthèse pour ralentir, relâcher les tensions et revenir à soi.\n\nSelon vos besoins et vos envies du moment, elle adapte sa pratique pour proposer un massage personnalisé, plus global ou plus ciblé sur certaines zones du corps."
+      ]
+    },
+    {
+      "heading": "Les massages de Claire",
+      "headingStyle": "small",
+      "paragraphs": [
+        "le massage californien, enveloppant et relaxant ;\n\ndes massages ciblés dos, nuque et visage, pour dénouer les zones particulièrement sollicitées ;\n\ndes massages personnalisés, adaptés à vos besoins du moment ;\n\ndes massages pour femmes enceintes, pensés pour offrir un temps de détente et de confort pendant la grossesse.\n\nClaire fait également partie de l’équipe KerFlow en tant que professeure de yoga, ce qui nourrit son approche attentive du corps, du mouvement et du relâchement."
+      ]
+    },
+    {
+      "heading": "Infos pratiques",
+      "headingStyle": "small",
+      "paragraphs": [
+        "Durées proposées - 1h ou 1h30\n\nDisponibilités - Les disponibilités de Claire sont variables, avec davantage de possibilités les lundis, vendredis et un week-end sur deux. N’hésitez pas à la contacter pour convenir d’un créneau.\n\nTarifs - A confirmer avec Claire directement"
+      ]
+    }
+  ],
+  "visualMode": "color",
+  "photo": {
+    "image": "/uploads/people/claire-1/photo/image.jpeg",
+    "crops": {
+      "profile": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "horizontalCard": {
+        "x": 50,
+        "y": 43.020422607404406,
+        "zoom": 1
+      },
+      "portraitCard": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "careCard": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "preventionCard": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      }
+    }
+  },
+  "imageClass": "foam",
+  "imageLabel": "Photo de Claire",
+  "links": {},
+  "visible": true,
+  "order": 2
+}
