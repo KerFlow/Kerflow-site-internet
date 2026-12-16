@@ -1,0 +1,58 @@
+{
+  "title": "Les cartes cadeaux KerFlow : offrez un moment pour soi !",
+  "tag": "Actualités",
+  "date": "Décembre 2026",
+  "readingTime": "1 min",
+  "excerpt": "Offrez à vos proches une parenthèse de bien-être et de mouvement grâce aux nouvelles cartes cadeaux KerFlow. Une attention qui fait du bien, à Noël comme tout au long de l'année.",
+  "intro": "Et si, plutôt qu'un objet, vous offriez du temps pour soi ? À l'approche des fêtes de fin d'année, KerFlow lance ses cartes cadeaux. Une belle occasion de faire découvrir notre Maison de mouvement et de mieux-être à ceux qui vous sont chers.",
+  "sections": [
+    {
+      "heading": "Une expérience à offrir",
+      "paragraphs": [
+        "Yoga, Pilates, mobilité, renforcement musculaire… Les cartes cadeaux KerFlow permettent de découvrir nos différentes pratiques dans un cadre chaleureux et bienveillant, quel que soit son niveau.\n\nPour Noël, un anniversaire ou simplement pour faire plaisir, offrez une invitation à bouger, à respirer et à prendre soin de soi."
+      ]
+    },
+    {
+      "heading": "Comment ça fonctionne ?",
+      "paragraphs": [
+        "- Choisissez la formule cadeau que vous souhaitez offrir.\n- Achetez votre carte cadeau depuis notre plateforme de réservation.\n- Offrez-la à votre proche, qui pourra réserver ses cours selon ses envies et ses disponibilités.\n🎁 Acheter une carte cadeau KerFlow"
+      ]
+    },
+    {
+      "heading": "Besoin d'un conseil ?",
+      "paragraphs": [
+        "Vous hésitez sur la formule à offrir ? Nous serons ravies de vous accompagner dans votre choix. N'hésitez pas à nous contacter ou à passer directement au studio !"
+      ]
+    }
+  ],
+  "visualMode": "image",
+  "photo": {
+    "image": "/uploads/blog/les-cartes-cadeaux-ker-flow-offrez-un-moment-pour-soi/photo/image.jpg",
+    "crops": {
+      "list": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "featured": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "home": {
+        "x": 50,
+        "y": 50,
+        "zoom": 1
+      },
+      "detail": {
+        "x": 0,
+        "y": 50,
+        "zoom": 1
+      }
+    }
+  },
+  "imageClass": "t-sand",
+  "imageLabel": "Carte cadeau",
+  "archived": false,
+  "order": 1
+}
