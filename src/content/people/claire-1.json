@@ -29,7 +29,7 @@
       ]
     }
   ],
-  "visualMode": "color",
+  "visualMode": "image",
   "photo": {
     "image": "/uploads/people/claire-1/photo/image.jpeg",
     "crops": {
