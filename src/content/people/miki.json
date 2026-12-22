@@ -63,7 +63,10 @@
   },
   "imageClass": "foam",
   "imageLabel": "Miki",
-  "links": {},
+  "links": {
+    "primaryLinkLabel": "Réservation",
+    "primaryLinkUrl": "https://calendly.com/miki-rituel-japonais77/soin-du-visage-japonais-massage-bien-etre"
+  },
   "visible": true,
   "order": 4
 }
